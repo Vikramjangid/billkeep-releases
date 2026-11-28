@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  12,
-    "latestVersionName":  "2.0.0",
-    "minVersionCode":  12,
-    "apkUrl":  "https://raw.githubusercontent.com/Vikramjangid/billkeep-releases/main/apk/BillKeep-2.0.0-code12.apk",
-    "sha256":  "14630c06599bfe5a08f95b247c0c3319d3db28f773eca399969736d958f5abb5",
+    "latestVersionCode":  13,
+    "latestVersionName":  "2.0.1",
+    "minVersionCode":  13,
+    "apkUrl":  "https://raw.githubusercontent.com/Vikramjangid/billkeep-releases/main/apk/BillKeep-2.0.1-code13.apk",
+    "sha256":  "1f5b5e885b0ffd3dfb9cfbe0e502d1281af39b1d2f379e881808263f47231cd0",
     "message":  ""
 }
